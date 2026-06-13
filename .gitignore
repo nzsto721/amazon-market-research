@@ -1,0 +1,6 @@
+# Dependencies (for reference only - templates use CDN)
+# Chart.js loaded via CDN in HTML, no local install needed
+# Google Fonts loaded via CDN in HTML, no local install needed
+.py,__pycache__
+.DS_Store
+Thumbs.db
